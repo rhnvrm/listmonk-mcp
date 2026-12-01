@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   docs:
-    uses: oddship/moat/.github/workflows/build-docs.yml@7f024a399bd850e8650af1ab38fb62d1d13d1e93
+    uses: oddship/moat/.github/workflows/build-docs.yml@60469e38466965191d13468faa5fa3548cc18263
     with:
       docs_dir: docs
       moat_version: v0.7.0
